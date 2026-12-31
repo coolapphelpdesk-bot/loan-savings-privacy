@@ -63,15 +63,16 @@
   <h2>1. Summary</h2>
   <p>Loan &amp; Savings (&ldquo;the app&rdquo;, package <code>coolapp.loansavings</code>) is a calculator published by <strong>TeamCoolApps</strong>. It shows what a loan costs and what savings become. It is not a bank or a lender, and it does not offer or arrange loans.</p>
   <ul>
-    <li><strong>No account and no internet permission.</strong> The app cannot send your entries anywhere by itself.</li>
+    <li><strong>No account.</strong> The calculators work without internet, and the app never sends your entries anywhere by itself.</li>
     <li>Your loans, savings plans and settings stay on your device.</li>
-    <li>There is <strong>no advertising, analytics, crash-reporting or tracking SDK</strong> in the app.</li>
+    <li>From <strong>1 September 2027</strong> the home page can show one advertising banner from Google AdMob. Until that date the advertising and consent libraries are not started. Your entries are never passed to them.</li>
+    <li>There is no analytics or crash-reporting SDK of ours in the app.</li>
   </ul>
 </section>
 
 <section class="card">
   <h2>2. Data we collect</h2>
-  <p>We, the developer, <strong>collect nothing through the app</strong>. We receive no names, amounts, financial details, locations, device identifiers or usage statistics. Only if you write to us do we receive your email address and your message, and we use them only to answer you.</p>
+  <p>We, the developer, receive <strong>none of your entries</strong>: no names, amounts, financial details or locations. For advertising, which starts on 1 September 2027, Google collects the data described in section 5; we only see totals, such as how often a banner was shown. Only if you write to us do we receive your email address and your message, and we use them only to answer you.</p>
 </section>
 
 <section class="card">
@@ -90,28 +91,38 @@
 
 <section class="card">
   <h2>4. Permissions used</h2>
-  <p>The app asks for <strong>no Android permission</strong>: no internet, storage, contacts, location, camera or microphone. Files are opened and saved through Android&rsquo;s own file picker, which gives access only to the file you choose.</p>
+  <table>
+    <thead><tr><th>Permission</th><th>Why</th></tr></thead>
+    <tbody>
+      <tr><td>Internet, network state</td><td>Only for the advertising banner and the consent form</td></tr>
+      <tr><td>Advertising ID and Android&rsquo;s advertising services (ad ID, attribution, topics)</td><td>Added by Google&rsquo;s advertising library; used from 1 September 2027</td></tr>
+      <tr><td>Wake lock, foreground service</td><td>May be added by Google&rsquo;s advertising library for its own background work</td></tr>
+    </tbody>
+  </table>
+  <p>Android grants these without asking. The app asks for no access to storage, contacts, location, camera or microphone. Files are opened and saved through Android&rsquo;s own file picker, which gives access only to the file you choose.</p>
 </section>
 
 <section class="card">
   <h2>5. Network activity and third parties</h2>
-  <p>The app itself makes no network connection. These things happen outside the app:</p>
+  <p>The calculators make no network connection. The app or other apps connect only for the following:</p>
   <ul>
+    <li><strong>Advertising: Google AdMob.</strong> From 1 September 2027 a banner can appear on the home page. Google then collects and shares data for showing and measuring advertising and for preventing fraud: the IP address (from which an approximate location can be derived), the advertising ID and other device identifiers, how the app and the banner are used, and diagnostic data. What you enter in the app is never included. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+    <li><strong>Consent: Google User Messaging Platform.</strong> In the European Economic Area, the United Kingdom, Switzerland and wherever else the law requires it, a form asks for your choice before any advertising is requested. You can change your choice at any time in the app under <em>Settings &rarr; Privacy choices</em>. You can also delete the advertising ID in Android&rsquo;s settings under <em>Privacy &rarr; Ads</em>.</li>
     <li><strong>Google Play rating card.</strong> After you have saved several plans, the app may ask Google Play to show its own rating card (Google Play In-App Review). The card belongs to the Play Store; what you enter there goes to Google under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. We only see public ratings and reviews.</li>
     <li><strong>Support page.</strong> &ldquo;Rate on Google Play&rdquo; opens the Play Store, &ldquo;Share the app&rdquo; opens Android&rsquo;s share sheet, and &ldquo;Contact us&rdquo; opens your email app. Nothing is sent until you send it.</li>
     <li><strong>Files you share.</strong> The app you send a file to handles it under its own rules.</li>
   </ul>
-  <p>There is <strong>no advertising, analytics, crash-reporting, social or attribution SDK</strong>.</p>
+  <p>There is no analytics, crash-reporting or social media SDK of ours in the app.</p>
 </section>
 
 <section class="card">
   <h2>6. Children&rsquo;s privacy</h2>
-  <p>The app is a financial calculator for adults and is not directed at children under 13. We do not knowingly collect personal information from children, and the app collects no personal information from anyone.</p>
+  <p>The app is a financial calculator for adults and is not directed at children under 13. We do not knowingly collect personal information from children, and we receive no personal information through the app.</p>
 </section>
 
 <section class="card">
   <h2>7. Data retention and deletion</h2>
-  <p>Your data stays on your device until you delete a plan on the home page, clear the app&rsquo;s storage in <em>Android Settings &rarr; Apps &rarr; Loan &amp; Savings &rarr; Storage &rarr; Clear storage</em>, or uninstall the app. Files you exported stay where you put them until you delete them. If you wrote to us, you can ask us at any time to delete your message.</p>
+  <p>Your data stays on your device until you delete a plan on the home page, clear the app&rsquo;s storage in <em>Android Settings &rarr; Apps &rarr; Loan &amp; Savings &rarr; Storage &rarr; Clear storage</em>, or uninstall the app. Files you exported stay where you put them until you delete them. If you wrote to us, you can ask us at any time to delete your message. Data that Google collects for advertising is kept and deleted under Google&rsquo;s policy.</p>
 </section>
 
 <section class="card">
